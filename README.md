@@ -1,4 +1,4 @@
-# Windows Server Enterprise Infrastructure Lab
+# Windows Server Infrastructure Lab
 
 A virtualized enterprise-style Windows Server environment created to practice system administration, networking, and identity management concepts.
 
